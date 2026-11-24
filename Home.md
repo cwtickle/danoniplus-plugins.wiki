@@ -1,6 +1,7 @@
 # 本リポジトリについて
 
 [Dancing☆Onigiri (CW Edition)](https://github.com/cwtickle/danoniplus) 向けの、カスタムJS・スキンをまとめたリポジトリです。  
+各リポジトリの説明については右のメニューをご覧ください。  
 
 ---
 
